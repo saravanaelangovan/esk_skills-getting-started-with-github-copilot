@@ -17,6 +17,20 @@ def adding(numbers):
     return sum(numbers)
 
 
+def subtracting(numbers):
+    """Subtract all numbers from the first number"""
+    if not numbers:
+        return 0
+    
+    numbers_list = list(numbers)
+    result = numbers_list[0]
+    
+    for num in numbers_list[1:]:
+        result -= num
+    
+    return result
+
+
 app = FastAPI(title="Mergington High School API",
               description="API for viewing and signing up for extracurricular activities")
 
